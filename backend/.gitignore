@@ -1,0 +1,27 @@
+# Python venv
+.venv/
+venv/
+
+# Firebase private key
+serviceAccountKey.json
+
+# Environment variables
+.env
+*.env
+
+# Bytecode / cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.log
+.DS_Store
+
+# Node (if frontend exists)
+node_modules/
+
+
+
+
+
+
